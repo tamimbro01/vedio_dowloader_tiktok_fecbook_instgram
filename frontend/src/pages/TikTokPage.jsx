@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import SharedDownloader from '../components/SharedDownloader';
 import InstructionsCard from '../components/InstructionsCard';
+import PlatformGuides from '../components/PlatformGuides';
 import FaqAccordion from '../components/FaqAccordion';
 
 const tiktokInstructions = [
@@ -56,6 +57,9 @@ export default function TikTokPage() {
       <div className="mt-12">
         <InstructionsCard platform="TikTok" steps={tiktokInstructions} />
       </div>
+
+      {/* TikTok Specific SEO Guides & Tutorials */}
+      <PlatformGuides platform="tiktok" />
 
       <FaqAccordion
         title="TikTok Downloader FAQs"

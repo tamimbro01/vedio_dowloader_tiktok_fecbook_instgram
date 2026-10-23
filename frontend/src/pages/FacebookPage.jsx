@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import SharedDownloader from '../components/SharedDownloader';
 import InstructionsCard from '../components/InstructionsCard';
+import PlatformGuides from '../components/PlatformGuides';
 import FaqAccordion from '../components/FaqAccordion';
 
 const fbInstructions = [
@@ -56,6 +57,9 @@ export default function FacebookPage() {
       <div className="mt-12">
         <InstructionsCard platform="Facebook" steps={fbInstructions} />
       </div>
+
+      {/* Facebook Specific SEO Guides & Tutorials */}
+      <PlatformGuides platform="facebook" />
 
       <FaqAccordion
         title="Facebook Downloader FAQs"

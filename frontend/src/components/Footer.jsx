@@ -8,9 +8,9 @@ export default function Footer() {
   return (
     <footer className="bg-white border-t border-[#E5EDE7] mt-24">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 mb-10">
           {/* Brand Info */}
-          <div className="md:col-span-1 space-y-3">
+          <div className="lg:col-span-1 space-y-3">
             <Link to="/" className="flex items-center gap-2">
               <div className="w-8 h-8 rounded-lg bg-[#16A34A] flex items-center justify-center text-white">
                 <ArrowDownToLine className="w-4 h-4 stroke-[2.5]" />
@@ -39,6 +39,45 @@ export default function Footer() {
               <li>
                 <Link to="/instagram-downloader" className="text-[#647067] hover:text-[#16A34A] transition-colors">
                   Instagram Downloader
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Guides & Tutorials */}
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#17211B] mb-3">
+              <Link to="/guides" className="hover:text-[#16A34A] transition-colors">Guides & Tutorials</Link>
+            </h4>
+            <ul className="space-y-2 text-xs">
+              <li>
+                <Link to="/guides/how-to-download-facebook-videos" className="text-[#647067] hover:text-[#16A34A] transition-colors">
+                  Download Facebook Videos
+                </Link>
+              </li>
+              <li>
+                <Link to="/guides/how-to-download-facebook-videos-on-iphone" className="text-[#647067] hover:text-[#16A34A] transition-colors">
+                  Facebook on iPhone (Safari)
+                </Link>
+              </li>
+              <li>
+                <Link to="/guides/how-to-download-facebook-videos-on-android" className="text-[#647067] hover:text-[#16A34A] transition-colors">
+                  Facebook on Android
+                </Link>
+              </li>
+              <li>
+                <Link to="/guides/how-to-save-facebook-videos-to-camera-roll" className="text-[#647067] hover:text-[#16A34A] transition-colors">
+                  Save to Camera Roll
+                </Link>
+              </li>
+              <li>
+                <Link to="/guides/how-to-save-facebook-reel-to-your-phone" className="text-[#647067] hover:text-[#16A34A] transition-colors">
+                  Save Facebook Reel with Sound
+                </Link>
+              </li>
+              <li>
+                <Link to="/guides" className="text-[#16A34A] font-semibold hover:underline block pt-1">
+                  View All Guides →
                 </Link>
               </li>
             </ul>

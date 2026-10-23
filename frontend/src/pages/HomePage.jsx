@@ -3,6 +3,7 @@ import SharedDownloader from '../components/SharedDownloader';
 import PlatformShortcuts from '../components/PlatformShortcuts';
 import FeatureCards from '../components/FeatureCards';
 import HowItWorks from '../components/HowItWorks';
+import GuidesSection from '../components/GuidesSection';
 import FaqAccordion from '../components/FaqAccordion';
 
 const homeFaqs = [
@@ -52,6 +53,9 @@ export default function HomePage() {
 
       {/* 3-Step Flow */}
       <HowItWorks />
+
+      {/* Guides & Tutorials (SEO & AdSense Knowledge Base) */}
+      <GuidesSection />
 
       {/* FAQs */}
       <FaqAccordion items={homeFaqs} />

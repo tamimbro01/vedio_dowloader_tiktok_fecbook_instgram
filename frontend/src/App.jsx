@@ -9,6 +9,8 @@ import InstagramPage from './pages/InstagramPage';
 import PrivacyPage from './pages/PrivacyPage';
 import TermsPage from './pages/TermsPage';
 import NotFoundPage from './pages/NotFoundPage';
+import GuidesListPage from './pages/GuidesListPage';
+import GuideDetailPage from './pages/GuideDetailPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -32,6 +34,8 @@ export default function App() {
             <Route path="/facebook-downloader" element={<FacebookPage />} />
             <Route path="/tiktok-downloader" element={<TikTokPage />} />
             <Route path="/instagram-downloader" element={<InstagramPage />} />
+            <Route path="/guides" element={<GuidesListPage />} />
+            <Route path="/guides/:slug" element={<GuideDetailPage />} />
             <Route path="/privacy" element={<PrivacyPage />} />
             <Route path="/terms" element={<TermsPage />} />
             <Route path="*" element={<NotFoundPage />} />

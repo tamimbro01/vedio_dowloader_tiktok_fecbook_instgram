@@ -11,6 +11,7 @@ export default function Navbar() {
     { name: 'Facebook', path: '/facebook-downloader' },
     { name: 'TikTok', path: '/tiktok-downloader' },
     { name: 'Instagram', path: '/instagram-downloader' },
+    { name: 'Guides & Tutorials', path: '/guides' },
   ];
 
   const isActive = (path) => {

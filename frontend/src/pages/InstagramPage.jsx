@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import SharedDownloader from '../components/SharedDownloader';
 import InstructionsCard from '../components/InstructionsCard';
+import PlatformGuides from '../components/PlatformGuides';
 import FaqAccordion from '../components/FaqAccordion';
 
 const igInstructions = [
@@ -56,6 +57,9 @@ export default function InstagramPage() {
       <div className="mt-12">
         <InstructionsCard platform="Instagram" steps={igInstructions} />
       </div>
+
+      {/* Instagram Specific SEO Guides & Tutorials */}
+      <PlatformGuides platform="instagram" />
 
       <FaqAccordion
         title="Instagram Downloader FAQs"
