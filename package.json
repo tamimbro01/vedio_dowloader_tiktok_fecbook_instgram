@@ -1,0 +1,25 @@
+{
+  "name": "snapflow-social-downloader",
+  "version": "1.0.0",
+  "description": "Production-ready Social Media Video Downloader for Facebook, TikTok, and Instagram",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "node -e \"const { spawn } = require('child_process'); const be = spawn('npm', ['--prefix', 'backend', 'run', 'dev'], { stdio: 'inherit', shell: true }); const fe = spawn('npm', ['--prefix', 'frontend', 'run', 'dev'], { stdio: 'inherit', shell: true }); process.on('SIGINT', () => { be.kill(); fe.kill(); process.exit(); });\"",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  },
+  "keywords": [
+    "social-media-downloader",
+    "facebook-downloader",
+    "tiktok-downloader",
+    "instagram-downloader",
+    "yt-dlp",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT"
+}

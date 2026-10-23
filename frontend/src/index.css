@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #16A34A;
+  --color-brand-dark: #166534;
+  --color-brand-light: #F0FDF4;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-text: #17211B;
+  --color-brand-muted: #647067;
+  --color-brand-border: #E5EDE7;
+  --color-brand-error: #DC2626;
+  --color-brand-accent: #22C55E;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #F8FAF9;
+  color: #17211B;
+  overflow-x: hidden;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F0FDF4;
+}
+::-webkit-scrollbar-thumb {
+  background: #A7F3D0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #16A34A;
+}
+
+/* Smooth transitions */
+button, a, input {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Glassmorphism & card subtle elevation */
+.card-glass {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid #E5EDE7;
+  box-shadow: 0 4px 20px -2px rgba(22, 163, 74, 0.05), 0 2px 6px -1px rgba(0, 0, 0, 0.02);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -4px rgba(22, 163, 74, 0.12), 0 4px 10px -2px rgba(0, 0, 0, 0.04);
+  border-color: #BBF7D0;
+}
